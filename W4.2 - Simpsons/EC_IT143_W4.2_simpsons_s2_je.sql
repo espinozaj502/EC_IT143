@@ -1,0 +1,2 @@
+-- Q: How many transactions are recorded for each card member?
+-- A: I can group the Planet_Express records by Card_Member and count the transactions in each group.

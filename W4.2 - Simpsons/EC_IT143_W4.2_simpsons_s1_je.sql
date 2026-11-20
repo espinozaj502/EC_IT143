@@ -1,0 +1,1 @@
+-- Q: How many transactions are recorded for each card member?

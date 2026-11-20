@@ -1,0 +1,1 @@
+-- Q: How many players are there on each team?
